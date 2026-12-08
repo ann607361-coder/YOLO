@@ -1,0 +1,32 @@
+# Python
+pycache/
+*.py[cod]
+
+# Virtual Environments
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# YOLO Models
+*.pt
+*.pth
+
+# Fire Smoke Dataset
+datasets/fire_smoke/*
+!datasets/fire_smoke/data.yaml
+
+# Neural Ocean Dataset
+datasets/neural_ocean/*
+!datasets/neural_ocean/data.yaml
+
+# Training Videos
+videos/
+
+# Generated Outputs
+outputs/
+
+# YOLO Runs
+runs/

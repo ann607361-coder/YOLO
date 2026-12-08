@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['fire', 'smoke']
+
+roboflow:
+  workspace: gfo-fc1de
+  project: fire-and-smoke-detector-yykya
+  version: 14
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/gfo-fc1de/fire-and-smoke-detector-yykya/dataset/14

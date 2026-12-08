@@ -1,0 +1,36 @@
+# Target: Windows x64, Python 3.13.x
+
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.8.0+cu126
+torchvision==0.23.0+cu126
+
+# Core YOLO and Roboflow
+ultralytics>=8.3.0,<9.0
+roboflow>=1.1.0,<2.0
+
+# Computer vision / numerical processing
+opencv-python>=4.11.0,<4.13
+numpy==2.2.6
+Pillow>=10.0,<13.0
+PyYAML>=6.0,<7.0
+scipy>=1.13,<2.0
+
+# Results, plotting, and data handling
+matplotlib>=3.9,<4.0
+pandas>=2.2,<3.0
+polars>=1.0,<2.0
+tqdm>=4.66,<5.0
+requests>=2.31,<3.0
+psutil>=5.9,<8.0
+nvidia-ml-py>=12.0
+
+# Ultralytics tracking / solutions (ObjectCounter and VisionEye)
+lap>=0.5.12
+shapely>=2.0,<3.0
+ultralytics-thop>=2.2.4
+
+# Jupyter Notebook and VS Code kernel
+notebook>=7.2,<8.0
+ipykernel>=6.29,<8.0
+ipython>=8.20,<10.0
+ipywidgets>=8.1,<9.0
