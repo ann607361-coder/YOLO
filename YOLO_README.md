@@ -112,8 +112,7 @@ Universe. No Roboflow API key is required by these workflows.
     Ocean](https://universe.roboflow.com/neural-ocean/neural_ocean/dataset/3)
 -   Version: 3
 -   Format: YOLO
--   Additional unseen images: [Google Drive Test
-    Images](https://drive.google.com/drive/folders/1niy-KRL_1TD1ly0DLOn4DmzBa18wxRsu?usp=sharing)
+-   Additional unseen images: In folder test_images
 
 ### Object Counting and VisionEye
 
